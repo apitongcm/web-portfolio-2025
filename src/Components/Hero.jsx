@@ -4,13 +4,12 @@ import Connect from "./Connect";
 
 function TypewriterHero() {
   const words = [
-    "4 years in Automotive Software.",
-    "A System/Embedded Engineer.",
-    "A Master's in Computer Science student",
-    "A Graduate of Electronics Engineering",
-    "A Design Engineer and Researcher",
-    "A Freelancer and a consultant",
-    "Living in Iloilo City, Philippines"
+    "3+ Years in Automotive Software.",
+    "System & Embedded Engineer.",
+    "Computer Science Graduate Student.",
+    "Electronics Engineering Graduate.",
+    "Freelancer & Tech Consultant.",
+    "Based in Kaohsiung, Taiwan"
     ];
 
   const [wordIndex, setWordIndex] = useState(0);
